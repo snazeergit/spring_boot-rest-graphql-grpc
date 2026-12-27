@@ -1,0 +1,36 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.example.employees.grpc.proto";
+option java_outer_classname = "EmployeeApiProto";
+
+package employee;
+
+service EmployeeService {
+  rpc ListEmployees (Empty) returns (ListEmployeesResponse);
+  rpc GetEmployee (EmployeeId) returns (Employee);
+  rpc CreateEmployee (EmployeeInput) returns (Employee);
+  rpc UpdateEmployee (UpdateEmployeeRequest) returns (Employee);
+  rpc DeleteEmployee (EmployeeId) returns (DeleteEmployeeResponse);
+}
+
+message Empty {}
+message EmployeeId { int64 id = 1; }
+message EmployeeInput {
+  string first_name = 1;
+  string last_name = 2;
+  string email = 3;
+  string department = 4;
+  double salary = 5;
+}
+message Employee {
+  int64 id = 1;
+  string first_name = 2;
+  string last_name = 3;
+  string email = 4;
+  string department = 5;
+  double salary = 6;
+}
+message ListEmployeesResponse { repeated Employee employees = 1; }
+message UpdateEmployeeRequest { int64 id = 1; EmployeeInput employee = 2; }
+message DeleteEmployeeResponse { bool deleted = 1; }
