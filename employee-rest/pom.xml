@@ -6,6 +6,7 @@
         <groupId>com.example.employees</groupId>
         <artifactId>employee-crud-services</artifactId>
         <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
     </parent>
 
     <artifactId>employee-rest</artifactId>
@@ -26,7 +27,9 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+                <version>${spring-boot.version}</version>
                 <configuration>
+                    <skip>false</skip>
                     <mainClass>com.example.employees.rest.EmployeeRestApplication</mainClass>
                 </configuration>
             </plugin>
