@@ -5,15 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="acb1c83b-dfb2-42e9-95f2-1c6329ff9211" name="Changes" comment="Initial Commit">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee-common/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/employee-common/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee-graphql/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/employee-graphql/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee-grpc/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/employee-grpc/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee-grpc/target/classes/com/example/employees/grpc/EmployeeGrpcService.class" beforeDir="false" afterPath="$PROJECT_DIR$/employee-grpc/target/classes/com/example/employees/grpc/EmployeeGrpcService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee-grpc/target/classes/com/example/employees/grpc/proto/UpdateEmployeeRequest$Builder.class" beforeDir="false" afterPath="$PROJECT_DIR$/employee-grpc/target/classes/com/example/employees/grpc/proto/UpdateEmployeeRequest$Builder.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee-grpc/target/classes/com/example/employees/grpc/proto/UpdateEmployeeRequest.class" beforeDir="false" afterPath="$PROJECT_DIR$/employee-grpc/target/classes/com/example/employees/grpc/proto/UpdateEmployeeRequest.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/employee-rest/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/employee-rest/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NOTES.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,6 +48,9 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3O3hsRyzzOWAY1Wrgo7zfZDrFwk" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="flattenModules" value="true" />
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -145,7 +140,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798406882032</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Initial Commit">
+      <option name="closed" value="true" />
+      <created>1798437610571</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798437610572</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
